@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>حقها | السعر العادل لعربيتك</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0d0d;--panel:#1a1a1a;--line:#333;--ink:#fff;--mute:#b5b5b5;--y:#FFC700;--on-y:#111;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,Tahoma,Arial,sans-serif;line-height:1.7;font-size:17px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+header img{height:34px;display:block}
+.btn{display:inline-block;background:var(--y);color:var(--on-y);font:800 18px Cairo,Tahoma,sans-serif;border:0;border-radius:12px;padding:12px 26px;text-decoration:none;cursor:pointer}
+.btn.sm{font-size:15px;padding:7px 18px}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;padding:36px 0 64px}
+h1{font-size:clamp(40px,8vw,76px);font-weight:900;line-height:1.15;margin:0 0 16px}
+.hero p{color:var(--mute);font-size:19px;margin:0 0 26px;max-width:30em}
+.bubble{background:#fff;color:#111;border-radius:28px;padding:26px 20px 22px;text-align:center;position:relative;max-width:320px;margin:0 auto;transform:rotate(-3deg)}
+.bubble::after{content:"";position:absolute;bottom:-22px;right:44px;border:14px solid transparent;border-top:24px solid #fff;border-bottom:0}
+.bubble b{display:block;font-size:20px;border-bottom:3px solid var(--y);padding-bottom:8px;margin-bottom:6px}
+.bubble span{font-size:64px;font-weight:900;color:#111;line-height:1.2;letter-spacing:6px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,5vw,40px);font-weight:800;margin:0 0 8px}
+.sub{color:var(--mute);margin:0 0 28px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.why p{margin:0;color:var(--mute)}
+.why strong{color:var(--y);display:block;font-size:20px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+ol.steps li{display:flex;gap:16px;align-items:flex-start;background:var(--panel);border-radius:14px;padding:18px 20px}
+ol.steps i{flex:none;width:38px;height:38px;border-radius:50%;background:var(--y);color:var(--on-y);font:900 19px Cairo;display:grid;place-items:center;font-style:normal}
+ol.steps b{display:block;font-size:19px}
+ol.steps span{color:var(--mute)}
+form{background:var(--panel);border-radius:20px;padding:26px;display:grid;gap:18px;grid-template-columns:1fr 1fr}
+fieldset{border:0;padding:0;margin:0;grid-column:1/-1;display:grid;gap:14px;grid-template-columns:1fr 1fr}
+legend{font-weight:800;font-size:20px;color:var(--y);padding:0;margin-bottom:12px;float:right;width:100%}
+.f{display:grid;gap:5px;align-content:start}
+.full{grid-column:1/-1}
+label{font-weight:600;font-size:15px}
+input,select,textarea{width:100%;background:#0d0d0d;color:#fff;border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit;font-size:16px}
+input::placeholder,textarea::placeholder{color:#777}
+textarea{min-height:84px;resize:vertical}
+.ref{display:grid;gap:10px;background:#0d0d0d;border:1.5px solid var(--y);border-radius:14px;padding:16px}
+.ref h3{margin:0;font-size:18px;color:var(--y)}
+.ref .row{border-top:1px solid var(--line);padding-top:10px}
+.ref .row b{display:block}.ref .row .pr{font-weight:800;font-size:19px}
+.ref .row small,.ref .ft{color:var(--mute);font-size:14px;display:block}
+.lb{font-weight:600;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;font-weight:600;cursor:pointer;background:#0d0d0d}
+.chip input{width:auto;accent-color:#FFC700;margin:0}
+.chip:has(input:checked){border-color:var(--y);background:#2a2300}
+.lst{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;background:#0d0d0d;border:1.5px solid var(--line);border-radius:10px;padding:14px}
+.lst label{display:flex;gap:10px;align-items:center;font-weight:600}
+.lst input{width:auto;accent-color:#FFC700;margin:0}
+.demo{background:var(--y);color:var(--on-y);font-weight:800;text-align:center;padding:8px 14px;border-radius:0 0 12px 12px;font-size:14px}
+.brand{display:flex;align-items:center;gap:10px}
+.tag{border:1.5px solid var(--y);color:var(--y);border-radius:999px;padding:1px 10px;font-weight:800;font-size:13px;line-height:1.5}
+.hide{display:none}
+input[type=file]{padding:9px}.fl{color:var(--mute);font-size:14px;word-break:break-word}
+input[type=file]::file-selector-button{background:var(--y);color:#111;border:0;border-radius:8px;padding:6px 14px;margin-inline-end:12px;font:700 14px Cairo,Tahoma,sans-serif;cursor:pointer}
+.note{grid-column:1/-1;color:var(--mute);font-size:15px;margin:0}
+.err{color:#ff8a80;grid-column:1/-1;margin:0;min-height:1.4em}
+footer{border-top:1px solid var(--line);padding:32px 0 40px;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;color:var(--mute)}
+footer img{height:30px}
+footer a{color:var(--y);font-weight:700}
+@media(max-width:720px){.lst{grid-template-columns:1fr}.hero,.why,form,fieldset{grid-template-columns:1fr}.bubble{order:-1;margin-bottom:30px}.hero{padding-top:12px}}
+@media(prefers-reduced-motion:no-preference){.bubble{animation:b 6s ease-in-out infinite}@keyframes b{50%{transform:rotate(2deg) translateY(-6px)}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="demo" role="note">نسخة تجريبية (Demo): الموقع لسه تحت التطوير والأسعار المعروضة تقريبية.</div>
+<header>
+<div class="brand"><img src="data:image/png;base64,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" alt="حقها 7a2haa" width="177" height="34"><span class="tag" dir="ltr">demo</span></div>
+<a class="btn sm" href="#form">اعرف سعر عربيتك</a>
+</header>
+
+<main>
+<div class="hero">
+<div>
+<h1>عربيتك تستاهل كام؟</h1>
+<p>مفيش مرجع لأسعار العربيات المستعملة في مصر، فالناس بتعلن بسعر عالي جدًا أو واطي جدًا. حقها هو المرجع: قولنا تفاصيل عربيتك وهنقولك سعرها العادل. ببلاش.</p>
+<a class="btn" href="#form">ابدأ دلوقتي</a>
+</div>
+<div class="bubble" aria-label="السعر العادل غير معروف"><b>السعر العادل</b><span>؟؟؟</span></div>
+</div>
+
+<section>
+<h2>ليه حقها؟</h2>
+<p class="sub">السوق عندنا مفيهوش تأمين إجباري ولا قاعدة بيانات بالشاسيه، فمحدش عارف تاريخ العربية الحقيقي.</p>
+<div class="why">
+<p><strong>الإعلانات مش مرجع</strong>نفس العربية بتتعرض بفروق ضخمة في السعر، وده بيخلي البايع يخسر أو يفضل مستني شهور.</p>
+<p><strong>كل تفصيلة بتفرق</strong>حوادث، دواخل، رشّ، استيراد، تعديلات، والكيلومترات. بنسألك عن كل ده عشان السعر يطلع دقيق.</p>
+</div>
+</section>
+
+<section>
+<h2>إزاي بنشتغل</h2>
+<p class="sub">ثلاث خطوات وبتخلص.</p>
+<ol class="steps">
+<li><i>1</i><div><b>املا بيانات عربيتك</b><span>الماركة والموديل والسنة وحالتها بالتفصيل. ولو معاك تقرير فحص ابعته معاها وتوفّر على نفسك الكتابة.</span></div></li>
+<li><i>2</i><div><b>بنراجع كل تفصيلة</b><span>بنقارن حالة عربيتك بالسوق وبنحسب تأثير كل عيب أو ميزة.</span></div></li>
+<li><i>3</i><div><b>بنبعتلك السعر العادل</b><span>على واتساب، من غير أي مقابل.</span></div></li>
+</ol>
+</section>
+
+<section id="form">
+<h2>اعرف سعر عربيتك</h2>
+<p class="sub">كل ما كانت البيانات أدق، كان السعر أدق. لو مش متأكد من حاجة اكتب «مش عارف».</p>
+<form id="f" novalidate>
+<fieldset>
+<legend>العربية</legend>
+<div class="f"><label for="make">الماركة</label><select id="make"><option value="">اختار</option></select></div>
+<div class="f"><label for="model">الموديل</label><select id="model" disabled><option value="">اختار الماركة الأول</option></select></div>
+<div class="f"><label for="year">سنة الصنع</label><select id="year" disabled><option value="">اختار الموديل الأول</option></select></div>
+<div class="f hide" id="otherw"><label for="other">اكتب الماركة والموديل والسنة</label><input id="other" placeholder="مثال: نيسان صني 2018"></div>
+<div class="f"><label for="km">الكيلومترات</label><input id="km" required inputmode="numeric" placeholder="85000"></div>
+<div class="f"><label for="trim">الفئة</label><select id="trim"><option value="">اختار</option><option>كاملة</option><option>فئة أولى</option><option>متوسطة</option></select></div>
+<div class="f"><label for="gov">المحافظة</label><select id="gov"><option value="">اختار</option></select></div>
+<div class="f"><label for="city">المدينة / المركز</label><select id="city" disabled><option value="">اختار المحافظة الأول</option></select></div>
+</fieldset>
+
+<fieldset>
+<legend>الحوادث والدواخل</legend>
+<div class="f"><label for="acc">عملت حوادث كبيرة؟</label><select id="acc"><option value="">اختار</option><option>لا، مفيش</option><option>أيوه</option></select></div>
+<div class="f full hide" id="innw"><span class="lb" id="innl">الدواخل: اختار القطع اللي اتغيرت أو اتصلحت (تقدر تختار أكتر من واحدة)</span><div class="lst" id="innbox" role="group" aria-labelledby="innl"></div></div>
+</fieldset>
+
+<fieldset>
+<legend>الدهان والحالة</legend>
+<div class="f full"><span class="lb" id="pl">فيها دهان؟ اختار الأماكن المدهونة (تقدر تختار أكتر من واحد)</span><div class="chips" id="paintbox" role="group" aria-labelledby="pl"></div></div>
+<div class="f full"><span class="lb" id="cl">فيها دق على البارد؟ اختار الأماكن (تقدر تختار أكتر من واحد)</span><div class="chips" id="coldbox" role="group" aria-labelledby="cl"></div></div>
+<div class="f"><label for="intc">حالة الداخلية</label><select id="intc"><option value="">اختار</option><option>ممتازة</option><option>كويسة</option><option>متوسطة</option><option>محتاجة شغل</option></select></div>
+<div class="f"><label for="imp">وكيل ولا وارد الخارج؟</label><select id="imp"><option value="">اختار</option><option>وكيل</option><option>وارد الخارج</option><option>مش عارف</option></select></div>
+<div class="f hide" id="impw"><label for="impt">وارد من أي دولة؟</label><input id="impt" placeholder="اليابان، أمريكا، الخليج"></div>
+<div class="f"><label for="mod">متعدّلة؟</label><select id="mod"><option value="">اختار</option><option>لا</option><option>أيوه</option></select></div>
+<div class="f hide" id="modw"><label for="modt">إيه التعديلات؟</label><input id="modt" placeholder="شكمان، ضبط ماكينة، جنوط"></div>
+<div class="f"><label for="maint">آخر صيانة (اختياري، مش بتأثر على السعر)</label><select id="maint"><option value="">اختار</option><option>أقل من 10,000 كم</option><option>من 10,000 لـ 20,000 كم</option><option>أكتر من 20,000 كم</option><option>مش فاكر</option></select></div>
+<div class="f full"><label for="more">أي تفاصيل تانية</label><textarea id="more" placeholder="ناقل الحركة، فتحة السقف، الإطارات، الصيانة، عدد الملاك، أي عيوب أو مميزات"></textarea></div>
+</fieldset>
+
+<fieldset>
+<legend>بياناتك</legend>
+<div class="f"><label for="ph">رقم واتساب</label><input id="ph" type="tel" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
+<p class="note full">ملحوظة: بعد ما تضغط الزرار، ابعت صور العربية وتقرير الفحص (لو معاك) في نفس الشات على واتساب. ولو معاك تقرير فحص مش لازم تكتب كل التفاصيل.</p>
+</fieldset>
+
+<p class="err" id="err" role="alert"></p>
+<div class="full" id="res"></div>
+<div class="full"><button class="btn" type="submit">احسب السعر العادل</button></div>
+</form>
+</section>
+</main>
+
+<footer>
+<img src="data:image/png;base64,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" alt="حقها" width="56" height="30">
+<span>حقها… السعر العادل لعربيتك</span>
+<a href="https://www.instagram.com/7a2haa/" target="_blank" rel="noopener">تابعنا على انستجرام @7a2haa</a>
+</footer>
+</div>
+
+<script>
+// ضع رقم واتساب الخاص بك هنا بالصيغة الدولية بدون + (مثال: 201012345678)
+var WA = "201062258379";
+function $(i){return document.getElementById(i)}
+function toggle(sel,box,yes){$(sel).addEventListener("change",function(){var on=yes.indexOf($(sel).value)>-1;$(box).classList.toggle("hide",!on)})}
+var G={"القاهرة":"مدينة نصر،مصر الجديدة،المعادي،التجمع الخامس،الرحاب،مدينتي،الشروق،مدينة بدر،العاصمة الإدارية،حلوان،شبرا،عين شمس،المقطم،الزمالك،وسط البلد",
+"الجيزة":"الدقي،المهندسين،العجوزة،الهرم،فيصل،6 أكتوبر،الشيخ زايد،إمبابة،بولاق الدكرور،الحوامدية،البدرشين،العياط،أوسيم،الصف",
+"الإسكندرية":"سموحة،سيدي جابر،سيدي بشر،المنتزه،ستانلي،محرم بك،الإبراهيمية،العجمي،العامرية،برج العرب،المندرة",
+"القليوبية":"بنها،شبرا الخيمة،العبور،قليوب،الخانكة،القناطر الخيرية،طوخ،كفر شكر،شبين القناطر،الخصوص",
+"الشرقية":"الزقازيق،العاشر من رمضان،بلبيس،منيا القمح،أبو كبير،فاقوس،ههيا،ديرب نجم،الحسينية،أبو حماد",
+"الدقهلية":"المنصورة،طلخا،ميت غمر،السنبلاوين،أجا،شربين،دكرنس،المنزلة،بلقاس،جمصة،تمي الأمديد",
+"البحيرة":"دمنهور،كفر الدوار،رشيد،إدكو،أبو حمص،كوم حمادة،إيتاي البارود،شبراخيت،الدلنجات،وادي النطرون،حوش عيسى",
+"المنوفية":"شبين الكوم،مدينة السادات،منوف،أشمون،قويسنا،الباجور،بركة السبع،تلا،الشهداء",
+"الغربية":"طنطا،المحلة الكبرى،كفر الزيات،زفتى،السنطة،بسيون،قطور،سمنود",
+"كفر الشيخ":"كفر الشيخ،دسوق،بلطيم،سيدي سالم،الحامول،فوه،مطوبس،بيلا،قلين،الرياض",
+"دمياط":"دمياط،دمياط الجديدة،رأس البر،فارسكور،كفر سعد،الزرقا",
+"بورسعيد":"بورسعيد،بورفؤاد،الزهور،العرب",
+"الإسماعيلية":"الإسماعيلية،فايد،القنطرة شرق،القنطرة غرب،التل الكبير،القصاصين",
+"السويس":"السويس،الأربعين،عتاقة،فيصل،الجناين",
+"شمال سيناء":"العريش،الشيخ زويد،رفح،بئر العبد،الحسنة",
+"جنوب سيناء":"شرم الشيخ،دهب،نويبع،الطور،طابا،سانت كاترين،رأس سدر",
+"مطروح":"مرسى مطروح،العلمين،الحمام،الضبعة،سيدي براني،سيوة،النجيلة",
+"الفيوم":"الفيوم،سنورس،إطسا،طامية،إبشواي،يوسف الصديق",
+"بني سويف":"بني سويف،الواسطي،ناصر،إهناسيا،ببا،الفشن،سمسطا",
+"المنيا":"المنيا،ملوي،مغاغة،العدوة،بني مزار،أبو قرقاص،سمالوط،مطاي،دير مواس",
+"أسيوط":"أسيوط،ديروط،القوصية،أبنوب،منفلوط،أبو تيج،الغنايم،صدفا،الفتح",
+"سوهاج":"سوهاج،أخميم،جرجا،طهطا،المراغة،البلينا،دار السلام،المنشاة",
+"قنا":"قنا،نجع حمادي،دشنا،قوص،فرشوط،أبوتشت،نقادة،الوقف",
+"الأقصر":"الأقصر،إسنا،أرمنت،الطود،القرنة",
+"أسوان":"أسوان،كوم أمبو،إدفو،دراو،نصر النوبة،أبو سمبل",
+"البحر الأحمر":"الغردقة،سفاجا،القصير،مرسى علم،رأس غارب،الشلاتين",
+"الوادي الجديد":"الخارجة،الداخلة،الفرافرة،باريس،بلاط"};
+function opt(s,t){var o=document.createElement("option");o.textContent=t;o.value=t;s.appendChild(o)}
+for(var g in G){opt($("gov"),g)}
+$("gov").addEventListener("change",function(){var c=$("city");c.innerHTML="";var gv=$("gov").value;
+  if(!gv){c.disabled=true;var o=document.createElement("option");o.value="";o.textContent="اختار المحافظة الأول";c.appendChild(o);return}
+  var o=document.createElement("option");o.value="";o.textContent="اختار";c.appendChild(o);
+  G[gv].split("،").forEach(function(x){opt(c,x)});opt(c,"مدينة تانية");c.disabled=false});
+var D={"Mercedes":{"n":"مرسيدس","m":{"C180":{"n":"سي 180","y":{"2014":[["Avantgarde - Exclusive",1300000,1500000,"110K -> 195K",""]],"2013":[["Avantgarde",1200000,1400000,"150K -> 200K","فبريكا بالكامل"],["AMG (package)",1400000,1550000,"< 110K","فبريكا بالكامل"]],"2012":[["Elegance - Avantgarde",1150000,1350000,"140K -> 280K","فبريكا / او رشة حزام / ورفرف"],["Avantgarde - AMG (package)",1300000,1500000,"< 130K","فبريكا بالكامل (اكصدامين)"]],"2011":[["Elegance - Avantgarde",1050000,1150000,"170K -> 260K","رشة حزام / فبريكا عدا قطع"],["Avantgarde (Facelift)",1190000,1460000,"100K -> 150K","فبريكا بالكامل عدا الاكصدام"]],"2010":[["Classic - Elegance",900000,1100000,"150K -> 250K","اجزاء مرشوشة / بعض السيارات فبريكا"],["Avantgarde",1100000,1300000,"90K -> 150K","فبريكا بالكامل / بها رش رفرف"]],"2009":[["Classic",780000,900000,"150K -> 280K","فبريكا معظمها اجزاء ورشة حزام"],["Elegance - Avantgarde",1020000,1210000,"< 120K","فبريكا حالة نادرة + عداد قليل"]]}}}},"Kia":{"n":"كيا","m":{"Cerato":{"n":"سيراتو","y":{"2018":[["EX (كوري)",780000,780000,"125K","راشة باب سواق وعتبة / صيانة منتظمة (القاهرة)"],["Full Option (كوري)",900000,900000,"90K","فبريكا عدا باب / صيانات منتظمة + طقم كاوتش جديد (سوهاج)"]],"2017":[["LX (وكيل)",730000,750000,"100K -> 115K","فبريكا بالكامل / صيانات منتظمة (مدينة نصر)"],["الفئة الثانية (وكيل)",800000,800000,"115K","راشة رفرف / صيانات منتظمة (المعادي)"],["Full Option (وكيل)",880000,880000,"80K","فبريكا بالكامل عدا اكصدام / صيانة منتظمة + كاوتش جديد (مصر الجديدة)"]],"2016":[["LX (خليجي)",685000,685000,"245K","فبريكا بالكامل عدا الصدامين / صيانات توكيل (القاهرة)"],["EX الفئة الثانية (خليجي)",750000,750000,"95K","فبريكا عدا بابين / صيانة توكيل (6 اكتوبر)"],["Full Option (كوري)",800000,800000,"120K","فبريكا عدا الصدامين ومرمة / صيانة معتمدة (القاهرة)"]],"2015":[["EX (خليجي)",680000,680000,"110K","فبريكا بالكامل عدا الاكصدام / صيانات منتظمة (الجيزة)"],["EX (كوري)",700000,700000,"180K","راشة حزام / صيانة منتظمة (القاهرة)"],["Full Option (كوري)",780000,780000,"130K","راشة حزام / صيانة منتظمة (شبين الكوم)"]],"2014":[["الفئة الثانية (وكيل - Facelift)",580000,580000,"230K","فبريكا بالكامل / صيانات دورية في كوريا بنزين (المنصورة)"],["الفئة الثانية EX (كوري - استيراد)",630000,630000,"200K","راشة بالكامل ماعدا الدواخل / كل الصيانات عند كوريا بنزين (الجيزة)"],["Full Option (كوري)",700000,700000,"140K","راشة جنب / صيانات مركز معتمد (القاهرة)"]],"2013":[["الفئة الثانية (خليجي)",600000,600000,"110K","فبريكا بالكامل ماعدا رفرف امامي / صيانات توكيل (الاسكندرية)"],["الفئة الاولى (وكيل)",490000,490000,"220K","راشة حزام / عاملة عمرة وطقم سيرفس / صيانات توكيل لحد 150K (القاهرة)"]]}}}},"Mitsubishi":{"n":"ميتسوبيشي","m":{"Lancer":{"n":"لانسر","y":{"2018":[["Basic / Highline",630000,760000,"60K -> 120K","فبريكا بالكامل + بصمة"]],"2017":[["Midline",580000,640000,"90K -> 150K","فبريكا بالكامل"]],"2016":[["Midline",560000,620000,"100K -> 150K","فبريكا بالكامل + سيستم ايفو"]],"2015":[["Highline",540000,615000,"120K -> 180K","فبريكا بالكامل / راشة مرمات"]],"2014":[["Basic",530000,610000,"130K -> 200K","فبريكا بالكامل / راشة حزام"]],"2013":[["Highline",490000,580000,"155K -> 230K","راشة مرمات / راشة حزام"]],"2012":[["Basic / Highline",450000,530000,"160K -> 220K","راشة حزام"]],"2011":[["Midline",430000,510000,"160K -> 230K","المعظم فبريكا دواخل فقط"]]}}}},"Toyota":{"n":"تويوتا","m":{"Corolla":{"n":"كورولا","y":{"2019":[["Active / Highline",735000,815000,"85K -> 125K","فبريكا بالكامل + Protection"]],"2017":[["Active / Smart",710000,790000,"100K -> 150K","فبريكا بالكامل (اخر الشكل)"]],"2016":[["Active / Highline",700000,780000,"100K -> 160K","فبريكا بالكامل / راشة بعض المرمات"]],"2015":[["Comfort / Highline",650000,750000,"120K -> 180K","فبريكا بالكامل / راشة مرمات"]],"2014":[["Comfort / Smart (New Generation)",570000,700000,"130K -> 200K","فبريكا بالكامل عدا مرمات"]],"2012":[["Basic / Highline / Exclusive",500000,630000,"150K -> 200K","فبريكا بالكامل / راشة حزام (موديل 2013 اعلى 20 الف)"]],"2010":[["Highline / Exclusive",480000,650000,"160K -> 260K","فبريكا بالكامل معادا مرمات / راشة حزام (موديل 2011 ازيد 15 الف)"]],"2009":[["Active (Automatic)",480000,600000,"180K -> 300K","فبريكا معادا بعض المرمات / فبريكا دواخل فقط"]]}}}},"Hyundai":{"n":"هيونداي","m":{"Tucson":{"n":"توسان","y":{"2021":[["Standard (وكيل)",1320000,1320000,"90K","فبريكا بالكامل / صيانة توكيل (العاصمة)"],["Half-Full Turbo (وكيل)",1370000,1370000,"60K","فبريكا بالكامل / صيانة توكيل (دمنهور)"],["Full Option Turbo (وكيل)",1450000,1450000,"80K","فبريكا بالكامل + Protection / صيانات توكيل (القاهرة)"]],"2019":[["Standard",1150000,1150000,"140K","فبريكا عدا رفرف / طقم كاوتش (الاسكندرية)"],["Half-Full (وكيل)",1280000,1280000,"90K","فبريكا بالكامل / صيانة منتظمة (القاهرة)"],["Full Option Turbo (2020 اقل بـ 25 الف)",1350000,1350000,"100K","فبريكا عدا رفرف واكصدام (الشروق)"]],"2018":[["Standard (وكيل)",1050000,1050000,"140K","فبريكا عدا مرمات / صيانة توكيل (السنبلاوين)"],["Half-Full (وكيل)",1180000,1180000,"130K","فبريكا عدا الاكصدام / صيانة توكيل (طنطا)"],["Full Option (كوري)",1250000,1250000,"110K","فبريكا بالكامل / صيانة منتظمة (القاهرة)"]],"2017":[["Standard (خليجي)",980000,980000,"200K","راشة حزام / صيانة منتظمة (الشرقية)"],["Half-Full (كوري)",1150000,1150000,"110K","فبريكا عدا رفرف واكصدام / صيانة منتظمة + طقم كاوتش (المنصورة)"],["Full Option (كوري)",1180000,1180000,"100K","فبريكا بالكامل / صيانة منتظمة (القاهرة)"]],"2016":[["Standard (وكيل)",950000,950000,"190K","راشة حزام / صيانة توكيل (العاصمة)"],["Half-Full (وكيل)",1020000,1020000,"150K","فبريكا عدا مرمات في الحزام / صيانة منتظمة + طقم سيرفس (اسيوط)"],["Full Option (وكيل)",1100000,1100000,"130K","فبريكا بالكامل عدا اكصدام / صيانة توكيل + طقم كاوتش (القاهرة)"]]}}}},"BMW":{"n":"بي إم دبليو","m":{"320i":{"n":"320i","y":{"2018":[["Luxury / M Sport",1380000,1500000,"70K -> 125K","فبريكا بالكامل + صيانة توكيل + تعديل Exhaust"]],"2017":[["Luxury / M Sport",1300000,1480000,"90K -> 130K","فبريكا بالكامل + صيانات توكيل + Protection + تعديل الماتور"]],"2016":[["Luxury / Sport Line (LCI)",1260000,1440000,"100K -> 170K","فبريكا بالكامل + صيانات توكيل + Protection (Baseline دواخل 790 الف)"]],"2015":[["Baseline / Luxury Line",1070000,1180000,"130K -> 190K","فبريكا بالكامل + صيانات توكيل"]],"2014":[["Baseline",1000000,1100000,"180K -> 290K","فبريكا دواخل / بعض فبريكا اجزاء خارجية"],["Sport Line",1080000,1200000,"95K -> 160K","فبريكا بالكامل / او رش بعض اجزاء"]],"2013":[["Baseline",1000000,1070000,"170K -> 250K","فبريكا دواخل فقط وبعض فبريكا من الخارج"],["Luxury Line",1100000,1200000,"115K -> 200K","فبريكا بالكامل"]]}}}},"Fiat":{"n":"فيات","m":{"Tipo":{"n":"تيبو","y":{"2023":[["Half-Full",900000,900000,"60K","فبريكا عدا جزء في العتبة / صيانة توكيل (المعادي)"],["Full Option",980000,980000,"40K","فبريكا بالكامل / صيانة توكيل (شبرا الخيمة)"]],"2022":[["Standard",720000,720000,"120K","فبريكا عدا كبوت / صيانة منتظمة (الاسكندرية)"],["Half-Full",780000,780000,"85K","فبريكا بالكامل + Protection / صيانة توكيل (العاصمة / الخصوص)"],["Full Option",830000,830000,"100K","فبريكا بالكامل / صيانة منتظمة (القاهرة)"]],"2021":[["Standard",700000,700000,"140K","راشة رفرف فقط / صيانة توكيل (البحيرة)"],["Half-Full",740000,740000,"105K","فبريكا بالكامل / صيانة منتظمة (العبور)"],["Full Option",790000,790000,"80K","فبريكا بالكامل / صيانة توكيل (اكتوبر)"]],"2020":[["Standard",650000,650000,"140K","فبريكا عدا رفرف / صيانة توكيل (الشرقية)"],["Half-Full",700000,700000,"100K","فبريكا بالكامل / صيانات توكيل (شيراتون)"],["Full Option",760000,760000,"80K","فبريكا بالكامل / صيانة منتظمة (سوهاج)"]],"2019":[["Standard",595000,595000,"200K","راشة بره بالكامل / صيانات منتظمة (بنها)"],["Half-Full",660000,660000,"160K","فبريكا عدا باب راكب / صيانة توكيل حتى 100K (العاصمة)"],["Full Option",685000,685000,"90K","فبريكا بالكامل / صيانة منتظمة (القاهرة)"]],"2018":[["Standard",600000,600000,"190K","راشة حزام / صيانات منتظمة + كاوتش جديد (المعادي)"],["Half-Full",640000,640000,"130K","راشة ماسك / صيانة توكيل (مصر الجديدة)"],["Full Option",660000,660000,"105K","فبريكا عدا الصدامين / صيانة منتظمة (الشيخ زايد)"]]}}}},"Jeep":{"n":"جيب","m":{"Wrangler":{"n":"رانجلر","y":{"2017":[["Standard",1800000,1800000,"70K","فبريكا بالكامل / صيانة منتظمة (مدينتي)"],["Half-Full",1950000,1950000,"110K","فبريكا بالكامل / صيانة منتظمة (الاسماعيلية)"],["Full-Option",2150000,2150000,"","فبريكا بالكامل (القاهرة)"]],"2015":[["Standard",1650000,1650000,"130K","فبريكا عدا الصدامين / صيانة منتظمة (الهرم)"],["Half-Full",1800000,1800000,"100K","فبريكا عدا باب شنطة / صيانة توكيل (القاهرة)"],["Full Option",1980000,1980000,"90K","فبريكا عدا كبوت / صيانة توكيل (القاهرة)"]],"2014":[["Standard",1450000,1450000,"170K","راشة اجزاء خارجية / صيانة توكيل (الدقي)"],["Half-Full",1750000,1750000,"110K","راشة اكصدام / صيانة منتظمة (البحيرة)"],["Full-Option",1830000,1830000,"130K","فبريكا عدا اكصدام / صيانة توكيل حتى 100K (القاهرة)"]],"2013":[["Standard",1350000,1350000,"150K","راشة رفرف وكبوت / صيانة منتظمة (الاسكندرية)"],["Half-Full",1450000,1450000,"160K","راشة جنب / صيانة توكيل (القاهرة)"],["Full-Option",1650000,1650000,"120K","فبريكا بالكامل / صيانة منتظمة (القاهرة)"]],"2012":[["Standard",1150000,1150000,"195K","راشة بالكامل / صيانة توكيل حتى 100K (العجوزة)"],["Half Option",1300000,1300000,"140K","راشة باب خلفي / صيانة توكيل (مصر الجديدة)"],["Full-Option",1320000,1320000,"170K","راشة بالكامل / صيانة منتظمة (الوراق)"]],"2011":[["Standard",1000000,1000000,"190K","راشة حزام / صيانة منتظمة (العاصمة)"],["Half Option",1100000,1100000,"200K","راشة مرمات فقط / صيانة توكيل (القاهرة)"],["Full-Option",1200000,1200000,"160K","راشة حزام / صيانة منتظمة (القاهرة)"]]}}}}};
+function opt2(s,v,t){var o=document.createElement("option");o.value=v;o.textContent=t;s.appendChild(o)}
+function reset(id,txt,dis){var e=$(id);e.innerHTML="";opt2(e,"",txt);e.disabled=dis}
+function fmt(n){return n.toLocaleString("en-US")}
+function tx(i){var e=$(i);return e.selectedOptions&&e.selectedOptions[0]?e.selectedOptions[0].text:"-"}
+function showOther(){var on=$("make").value==="other"||$("model").value==="other"||$("year").value==="other";$("otherw").classList.toggle("hide",!on)}
+function ref(){}
+for(var bk in D){opt2($("make"),bk,D[bk].n)}opt2($("make"),"other","ماركة تانية");
+$("make").addEventListener("change",function(){var k=$("make").value;reset("model","اختار الماركة الأول",true);reset("year","اختار الموديل الأول",true);
+  if(D[k]){reset("model","اختار",false);for(var m in D[k].m)opt2($("model"),m,D[k].m[m].n);opt2($("model"),"other","موديل تاني")}
+  showOther();ref()});
+$("model").addEventListener("change",function(){var k=$("make").value,m=$("model").value;reset("year","اختار الموديل الأول",true);
+  if(D[k]&&D[k].m[m]){reset("year","اختار",false);Object.keys(D[k].m[m].y).sort(function(a,b){return b-a}).forEach(function(y){opt2($("year"),y,y)});opt2($("year"),"other","سنة تانية")}
+  showOther();ref()});
+$("year").addEventListener("change",function(){showOther();ref()});
+var INN={"بطاحة":17,"فردة شاسيه":27.5,"تغيير سقف":37.5,"دائر العتب من جوا (جزء)":5,"دائر العتب من جوا (كامل)":16,"القائم الأمامي":20,"القائم الوسطي":25,"القائم الخلفي":25,"الرفرف الخلفي (متغير)":15,"حلة الشنطة":17.5,"نص أمامي":45,"نص خلفي":40};
+var PAINT=["باب","حزام","سقف","كبوت","شنطة / باب شنطة","صدام أمامي","صدام خلفي","رفرف أمامي","رفرف خلفي"];
+var COLD=["باب","رفرف","القائم الخارجي","القائم الداخلي","كبوت","باب شنطة","عتب"];
+function chips(id,items,none){var b=$(id);[none].concat(items).forEach(function(t,i){var l=document.createElement("label");l.className="chip";var c=document.createElement("input");c.type="checkbox";c.value=t;c.dataset.none=i===0?"1":"";l.appendChild(c);l.appendChild(document.createTextNode(t));b.appendChild(l)});
+  b.addEventListener("change",function(e){var t=e.target;if(t.checked){[].forEach.call(b.querySelectorAll("input"),function(x){if(x!==t&&(t.dataset.none||x.dataset.none))x.checked=false})}})}
+function parts(id){return [].map.call($(id).querySelectorAll("input:checked"),function(x){return x.dataset.none?"":x.value}).filter(Boolean)}
+function sel(id){return $(id).querySelectorAll("input:checked").length}
+function jn(id){var p=parts(id);return p.length?p.join("، "):"مفيش"}
+function lst(id,items){var b=$(id);items.forEach(function(t){var l=document.createElement("label");var c=document.createElement("input");c.type="checkbox";c.value=t;l.appendChild(c);l.appendChild(document.createTextNode(t));b.appendChild(l)})}
+lst("innbox",Object.keys(INN));toggle("acc","innw",["أيوه"]);chips("paintbox",PAINT,"مفيش دهان");chips("coldbox",COLD,"مفيش دق على البارد");
+toggle("imp","impw",["وارد الخارج"]);toggle("mod","modw",["أيوه"]);
+
+var K={acc:{"أيوه":-0.12,"مش عارف":-0.06},inn:{"أيوه":-0.10,"مش عارف":-0.04},paint:{"جزء صغير واحد":-0.02,"كذا جزء صغير":-0.05,"رش كامل":-0.10,"مش عارف":-0.03},intc:{"ممتازة":0.02,"متوسطة":-0.03,"محتاجة شغل":-0.07},imp:{"وارد الخارج":-0.03,"مش عارف":-0.01},mod:{"أيوه":-0.04}};
+var KMSTEP=0.004,KMMIN=-0.10,KMMAX=0.08,SPREAD=0.05,ROUND=5000;
+function kmMid(s){var n=(s||"").match(/\d+/g);if(!n)return null;var a=n.map(function(x){return +x*1000});return a.length>1?(a[0]+a[1])/2:(/</.test(s)?a[0]*0.85:a[0])}
+function estimate(){
+  var mk=$("make").value,md=$("model").value,yr=$("year").value;
+  if(!D[mk]||!D[mk].m[md]||!D[mk].m[md].y[yr])return null;
+  var rows=D[mk].m[md].y[yr].slice().sort(function(a,b){return (a[1]+a[2])-(b[1]+b[2])});
+  var mids=rows.map(function(r){return(r[1]+r[2])/2});
+  var pos={"متوسطة":0,"فئة أولى":0.5,"كاملة":1}[$("trim").value];if(pos===undefined)pos=0.5;
+  var base;if(mids.length===1)base=mids[0];else{var x=pos*(mids.length-1),i=Math.floor(x),f=x-i;base=mids[i]+(i+1<mids.length?(mids[i+1]-mids[i])*f:0)}
+  var kms=rows.map(function(r){return kmMid(r[3])}).filter(function(k){return k});
+  var steps=[],m=1;
+  if(kms.length){var exp=kms.reduce(function(a,b){return a+b},0)/kms.length,km=parseFloat($("km").value.replace(/[^\d.]/g,""));
+    if(km>0){var p=Math.max(KMMIN,Math.min(KMMAX,-(km-exp)/10000*KMSTEP));steps.push(["الكيلومترات ("+fmt(km)+" مقابل المعتاد حوالي "+fmt(Math.round(exp/1000)*1000)+")",p]);m*=1+p}}
+  var pi=$("acc").value==="أيوه"?parts("innbox"):[];if(pi.length){var top=pi[0];pi.forEach(function(n){if(INN[n]>INN[top])top=n});var q=INN[top]/100;steps.push(["دواخل: "+top+" (أعلى نسبة بين اللي اتختاروا)",-q]);m*=1-q}
+  var pn=parts("paintbox").length,pp=pn===0?0:pn===1?-0.02:pn<=3?-0.05:-0.10;if(pp){steps.push(["دهان ("+pn+" مكان)",pp]);m*=1+pp}
+  var cn=parts("coldbox").length,cp=-Math.min(cn*0.01,0.05);if(cp){steps.push(["دق على البارد ("+cn+" مكان)",cp]);m*=1+cp}
+  [["intc","حالة الداخلية"],["imp","مصدر العربية"],["mod","تعديلات"]].forEach(function(x){var p=K[x[0]][$(x[0]).value];if(p){steps.push([x[1]+": "+$(x[0]).value,p]);m*=1+p}});
+  var price=Math.round(base*m/ROUND)*ROUND;
+  return{price:price,lo:Math.round(price*(1-SPREAD)/ROUND)*ROUND,hi:Math.round(price*(1+SPREAD)/ROUND)*ROUND,steps:steps,base:Math.round(base/ROUND)*ROUND}}
+function priceCard(e){
+  var c=document.createElement("div");c.setAttribute("role","status");
+  c.style.cssText="background:#FFC700;color:#111;border-radius:16px;padding:22px;display:grid;gap:8px;margin-bottom:14px";
+  function el(t,tag,css){var x=document.createElement(tag||"div");x.textContent=t;if(css)x.style.cssText=css;c.appendChild(x);return x}
+  if(!e){el("مفيش عندنا بيانات كافية للعربية دي دلوقتي.","b","font-size:20px");el("ابعت التفاصيل على واتساب وهنقيّمها ونبعتلك السعر العادل.","span");return c}
+  el("السعر العادل المقدّر لعربيتك","b","font-size:18px");
+  el(fmt(e.price)+" جنيه","div","font-size:clamp(36px,9vw,56px);font-weight:900;line-height:1.2");
+  el("النطاق المتوقع: من "+fmt(e.lo)+" إلى "+fmt(e.hi)+" جنيه","span","font-weight:600");
+  var d=document.createElement("details");d.style.cssText="margin-top:6px";
+  var sm=document.createElement("summary");sm.textContent="إزاي حسبنا السعر؟";sm.style.cssText="cursor:pointer;font-weight:800";d.appendChild(sm);
+  var l=document.createElement("div");l.style.cssText="display:grid;gap:4px;margin-top:8px;font-size:15px";
+  function row(a,b){var r=document.createElement("div");r.style.cssText="display:flex;justify-content:space-between;gap:12px";var x=document.createElement("span");x.textContent=a;r.appendChild(x);if(b!==undefined){var y=document.createElement("bdi");y.dir="ltr";y.style.fontWeight="800";y.textContent=b;r.appendChild(y)}l.appendChild(r)}
+  row("سعر السوق الأساسي لفئة عربيتك",fmt(e.base)+" جنيه");
+  e.steps.forEach(function(s){row(s[0],(s[1]>0?"+":"-")+Math.abs(s[1]*100).toFixed(1).replace(/\.0$/,"")+"%")});
+  d.appendChild(l);c.appendChild(d);
+  el("الموقع نسخة تجريبية (Demo). ده تقدير بناءً على إعلانات السوق وحالة العربية اللي كتبتها، مش تقييم نهائي.","small","opacity:.8");
+  return c}
+$("f").addEventListener("submit",function(e){
+  e.preventDefault();
+  var oth=$("make").value==="other"||$("model").value==="other"||$("year").value==="other";
+  var need=["make"].concat(oth?["other"]:["model","year"]).concat(["km","trim","gov","city","ph","acc","intc","imp","mod"]);
+  for(var i=0;i<need.length;i++){if(!$(need[i]).value.trim()){$("err").textContent="كمّل الخانات الناقصة عشان نقدر نحسب السعر.";$(need[i]).focus();return}}
+  var bx=($("acc").value==="أيوه"?["innbox"]:[]).concat(["paintbox","coldbox"]);for(var j=0;j<bx.length;j++){if(!sel(bx[j])){$("err").textContent="اختار قطع الدواخل، واختار «مفيش» في الدهان والدق على البارد لو مفيش.";$(bx[j]).querySelector("input").focus();return}}
+  $("err").textContent="";
+  var est=estimate();
+  function v(i){return $(i).value.trim()||"-"}
+  var t=["طلب تسعير جديد - حقها","",
+   "العربية: "+(oth?(($("make").value&&$("make").value!=="other"?tx("make")+" ":"")+v("other")):tx("make")+" "+tx("model")+" "+tx("year")),
+   "الكيلومترات: "+v("km"),
+   "الفئة: "+v("trim"),
+   "المحافظة: "+v("gov")+" - "+v("city"),
+   "حوادث كبيرة: "+v("acc")+($("acc").value==="أيوه"?" - الدواخل: "+jn("innbox"):""),
+   "دهان: "+jn("paintbox"),
+   "دق على البارد: "+jn("coldbox"),
+   "آخر صيانة: "+v("maint"),
+   "حالة الداخلية: "+v("intc"),
+   "وكيل / وارد: "+v("imp")+($("impt").value?" ("+v("impt")+")":""),
+   "تعديلات: "+v("mod")+($("modt").value?" ("+v("modt")+")":""),
+   "تفاصيل تانية: "+v("more"),
+   "السعر المقدر من الموقع: "+(est?fmt(est.price)+" جنيه":"-"),
+   "رقم العميل: "+v("ph")].join("\n");
+  var link="https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+  var r=$("res");r.innerHTML="";
+  var box=document.createElement("div");box.style.cssText="background:#0d0d0d;border:1.5px solid #FFC700;border-radius:12px;padding:16px;display:grid;gap:12px";
+  var h=document.createElement("b");h.textContent="عايز تأكيد أو تقييم أدق؟ ابعت التفاصيل على واتساب، وابعت صور العربية وتقرير الفحص في نفس الشات.";
+  var a=document.createElement("a");a.className="btn";a.href=link;a.target="_blank";a.rel="noopener";a.textContent="افتح واتساب";a.style.textAlign="center";
+  var ta=document.createElement("textarea");ta.readOnly=true;ta.value=t;ta.style.minHeight="150px";
+  var cp=document.createElement("button");cp.type="button";cp.className="btn sm";cp.textContent="انسخ الرسالة";
+  cp.onclick=function(){ta.select();try{navigator.clipboard.writeText(t).then(function(){cp.textContent="تم النسخ"},function(){document.execCommand("copy");cp.textContent="تم النسخ"})}catch(x){try{document.execCommand("copy");cp.textContent="تم النسخ"}catch(y){}}};
+  var n=document.createElement("span");n.style.color="#b5b5b5";n.textContent="لو الزرار مفتحش: انسخ الرسالة وابعتها على واتساب للرقم 01062258379";
+  box.append(h,a,cp,ta,n);var pc=priceCard(est);r.append(pc,box);pc.scrollIntoView({behavior:"smooth",block:"start"});
+});
+</script>
+</body>
+</html>
